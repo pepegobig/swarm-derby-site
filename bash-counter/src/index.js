@@ -14,7 +14,7 @@ const MIN_GAP_MS = 1500;
 const MAX_PER_HOUR = 3000;
 const HOUR_MS = 3_600_000;
 const ORIGINS = ["https://swarm-derby.sites.imd.fun", "https://swarm-derby.site.identitymd.eth.limo",
-  "https://do-it-for-imd.swarmderby.workers.dev"]; // the arcade site serves the game page too
+  "https://do-it-for-imd-games.swarmderby.workers.dev"]; // the Do It For IMD arcade shows the game page from this host
 const DERBY = "0x53d9aa0b925c5148bcc5f98f394872687f4c831c"; // SwarmDerby v2 on Robinhood Chain
 const NEXT_SWING_ID = "0x3346caae"; // nextSwingId()
 const SWINGS = "0x7903bd36"; // swings(uint256): player, league, ...
